@@ -16,6 +16,16 @@ Walk the flat room by room, photograph and note what you see, record meters, key
 ![A room](shots/laptop-room.png)
 ![Signing](shots/laptop-sign.png)
 
-<p><img src="shots/phone-home.png" width="260"> <img src="shots/phone-room.png" width="260"> <img src="shots/phone-room-arabic.png" width="260"></p>
+<p><img src="shots/phone-home.png" width="260"> <img src="shots/phone-room.png" width="260"> <img src="shots/phone-sign.png" width="260"></p>
 
 <img src="shots/pdf-page.png" width="420">
+
+## بالعربي
+
+![الرئيسية](shots/laptop-ar-home.png)
+![غرفة](shots/laptop-ar-room.png)
+![التوقيع](shots/laptop-ar-sign.png)
+
+<p><img src="shots/phone-ar-home.png" width="260"> <img src="shots/phone-ar-room.png" width="260"> <img src="shots/phone-ar-sign.png" width="260"></p>
+
+<img src="shots/pdf-page-ar.png" width="420">
