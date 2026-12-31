@@ -10,6 +10,8 @@ Walk the flat room by room, photograph and note what you see, record meters, key
 - Photos stay on the device; no account, no server
 - Works offline and installs to the home screen
 - The other side can sign from their own phone: the report file goes across and comes back, with no server
+- At move-out, the move-in photo shows faintly over the camera so the two shots line up
+- Monthly rent receipts, signed by the landlord, as PDF
 - A short About page with the idea and the features
 - Built with plain HTML, CSS and JavaScript, with its own PDF writer
 
