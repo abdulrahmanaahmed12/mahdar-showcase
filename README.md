@@ -9,6 +9,7 @@ Walk the flat room by room, photograph and note what you see, record meters, key
 - Arabic and English, phone and laptop
 - Photos stay on the device; no account, no server
 - Works offline and installs to the home screen
+- An About page that explains the idea, every feature, the on-screen symbols, privacy and limits
 - Built with plain HTML, CSS and JavaScript, with its own PDF writer
 
 ![Home](shots/laptop-home.png)
